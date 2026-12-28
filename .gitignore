@@ -112,3 +112,8 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Duplicate source archive already extracted in-place (saves ~38.3 MB of Git LFS quota)
+Assets/Art/Vehicles/maruti-800-ac/source/Maruti 800 AC.zip
+Assets/Art/Vehicles/maruti-800-ac/source/Maruti 800 AC.zip.meta
+

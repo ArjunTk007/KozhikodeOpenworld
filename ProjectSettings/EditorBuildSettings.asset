@@ -1,0 +1,291 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/World_Development.unity
+    guid: 071959ec89eefc54a94c5fec4b4d79a9
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_19.unity
+    guid: 3930a2b78596e1d4ea2c5fdf6502e25f
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_25.unity
+    guid: 3dcd70f30b7573846b53fb9d5fad029d
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_26.unity
+    guid: 8c455966785c1574db68b14e992d8a7f
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_27.unity
+    guid: fd3622c1e1cac8747aa7b483f66455c3
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_33.unity
+    guid: cf482fbf8347d5f4da82459aaf66bc93
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_34.unity
+    guid: 00ef5913d74bc4a49814f21e67a48ec7
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_35.unity
+    guid: c5d0b9eb5e8c6f041adb631f28c7f0cd
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_36.unity
+    guid: 180b950b58b17e24f89402b0e6b8bc2b
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_41.unity
+    guid: 5461fee2636c0044881f75515fbdd979
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_42.unity
+    guid: fa1f9a7751f6c224c803df028ab43bf6
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_43.unity
+    guid: 333305a559eefa044847bfc454048bc3
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_44.unity
+    guid: f80422eb55e519c4fa8d998081d9d155
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_51.unity
+    guid: d6f12adb71a1175408cd5aefb8c549c6
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_59.unity
+    guid: 30fbce46c958bdb469f67c2798b0086e
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_01.unity
+    guid: 959ef51dd471c7746bcfc03290a9e0fa
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_02.unity
+    guid: 6d64544efe5f9ae488ab968cfcab9e85
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_03.unity
+    guid: 326e849dd1099e44f9e345dc3a69765a
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_04.unity
+    guid: dd18418c23e8c8448a2f6642ac459271
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_09.unity
+    guid: cf9d19b1b31491a4d829968b22b07a28
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_10.unity
+    guid: 34740b3cf9eba4348ad6487fbd332e81
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_11.unity
+    guid: 9b856e40c8144d04dbf38eae2924a6ab
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_12.unity
+    guid: e7f5e8bd1ea39ff4bbe26e3a61cd1773
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_17.unity
+    guid: ec997476b93f7a146bac6bb877b2e07a
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_18.unity
+    guid: c623a1bb795207945a305496afad47d8
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_20.unity
+    guid: 65f41141cd23ef644bd78eef0b93f023
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_28.unity
+    guid: 3c9a077450a2eeb45ba2cfbf5a6486b7
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_13.unity
+    guid: 8def817eb5404164ba77f6f780d1b95f
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_14.unity
+    guid: 56a0ee1b8d63b6047b0a7070c28af89f
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_21.unity
+    guid: 172fd0bba1c4280468a6297fc8905c61
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_22.unity
+    guid: 0e92722390d281c43b11d46876c07cd9
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_23.unity
+    guid: f72ae7ed23cac8146bc287b5c1aaa9ea
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_29.unity
+    guid: d978f4d05bc81e0488ee6b9c50853e7c
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_30.unity
+    guid: 3d3f6f936e1a1954396ba650656d8277
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_31.unity
+    guid: 2f7b100decbee534c9e45b27afff2689
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_32.unity
+    guid: d67f595f58fccab4394483da5a7d6694
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_37.unity
+    guid: b662dcb042ed4ef4da5b8960e8b43458
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_38.unity
+    guid: b9a8294ef0586ea40b0ca4811b3e491a
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_39.unity
+    guid: 691453d4de0dbe84a86f1d343b33366d
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_45.unity
+    guid: d2c807291610b9f43b6f68d89212db80
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_46.unity
+    guid: e9a76fe3d3192104f85055235043ac62
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_47.unity
+    guid: 8dcc30c72997efa4b8bbc8fa3f822d4b
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_52.unity
+    guid: d8b64b51792c02b4cb0dd5527cf979da
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_53.unity
+    guid: b47f1c5c5345fe244bcb196f9ff855bd
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_54.unity
+    guid: 661ca83087347204f8ce298e26fc4c5c
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_60.unity
+    guid: b374c52f23a25eb40a393a33b236724c
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_61.unity
+    guid: 6a3c249085f7f584bb826cb621388bac
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_62.unity
+    guid: 144452e0fb96e1347a2b64e67448fa6b
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_65.unity
+    guid: 790ec3df8ffa3c24aac88c4b8f2170f7
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_66.unity
+    guid: f5ebb4a94e5b52949939b1434ee7cba2
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_67.unity
+    guid: f371ab810c5804d4aa841ba058799f99
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_68.unity
+    guid: 64f7bb14f5529ba4abc6ae473b41afe3
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_69.unity
+    guid: c861577d2111000459bde39e46f5d6ce
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_70.unity
+    guid: f6e0f57fb1e0f6c48a31ca264185c936
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_71.unity
+    guid: 0cd9c51f916e53f408ff7056bfcf30bc
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_72.unity
+    guid: 697ccb971b8db8043a62fbba319d5c58
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_73.unity
+    guid: 412fb5f0202541f4aa70cf2165a0a484
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_74.unity
+    guid: 3ed70b05f6428a844b98e5369e9ff68d
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_75.unity
+    guid: 85fe2fad56d280643a9130543ba5d7c4
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_76.unity
+    guid: 247cb26d68f3d9142ad223bee7f1b099
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_77.unity
+    guid: bf8da963c5e485d49bad30e32b70f495
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_78.unity
+    guid: bd774f6b012a023408c0834082cce3ab
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_79.unity
+    guid: 53a79fae414980649b09624798f6f98e
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_80.unity
+    guid: 10041704c7683e54fa70c6441a2e53b8
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_81.unity
+    guid: 6a8debf9cb1aa124697ff18bf8fed7f1
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_82.unity
+    guid: 574466921ecc50d4d8e7e54047304ac2
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_83.unity
+    guid: 3bcf946716cb3cc4b81b8855acd622e6
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_84.unity
+    guid: 52186a6876542754ea045fdbb5682872
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_85.unity
+    guid: b0004c0f23681a7458317e8324de4cc7
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_86.unity
+    guid: 924d7fc353847a34086afecf854054f0
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_87.unity
+    guid: 2f2862a8d95b73049853c75edd4770d7
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_88.unity
+    guid: 0f7576e2ec2979a4c8b6a8d6505c1ecd
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_89.unity
+    guid: 91c552f3c7297f847bd09ecdd20b28c4
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_90.unity
+    guid: 24fe1cabd42208c43b254d07217ac869
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_91.unity
+    guid: 90633f4ae4e20e54d84147cb25e4bfbe
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_92.unity
+    guid: d116e44a35a29f646b5f2f1cd54efaf4
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_93.unity
+    guid: 606e45fdef6642c4d9dd9f73f26c9699
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_94.unity
+    guid: 0ceb0fef225bd634da6925439666b28e
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_95.unity
+    guid: b398b3e9e83d44c44b0a141372f93438
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_96.unity
+    guid: fef43c5c19d077d4caf3489f716c1702
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_05.unity
+    guid: 506f188611adc074a8afe679d7aaf3cb
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_06.unity
+    guid: c24dbe03e8ee1ec45907de529ed69818
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_07.unity
+    guid: 87d2c34ca8f37b1478a9817fbfdcee8a
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_08.unity
+    guid: e7f22c522ac32364bb424f31927c3167
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_15.unity
+    guid: 7a48f174b33a66245bb7c159be50d16d
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_16.unity
+    guid: f43d86210b6d8004890f013c9906bc83
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_24.unity
+    guid: dd647764f8d1b924cb81d9dad18b993a
+  - enabled: 1
+    path: Assets/Concept04/Editable/Chunk_40.unity
+    guid: db33da9a1e9da4049bd4376afcd5d3b6
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_48.unity
+    guid: a0bf573233256f24dba01de5c067c31e
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_55.unity
+    guid: 92391b92890950b4ca0666c774858094
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_56.unity
+    guid: ba78aad2758286c4f9115e3df7a2a971
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_63.unity
+    guid: 8fad348375dfb924e8a1e8db616aa3cf
+  - enabled: 1
+    path: Assets/Maps/Chunks/Chunk_64.unity
+    guid: e32d3d2277390ab46a04f5c2b9242bb9
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

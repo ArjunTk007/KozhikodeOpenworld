@@ -1,0 +1,78 @@
+# Materials for Kozhikode Kovoor Safe House Base Model
+
+newmtl Mat_Wall_White
+Kd 0.94 0.93 0.91
+Ka 0.2 0.2 0.2
+Ks 0.08 0.08 0.08
+Ns 20.0
+d 1.0
+
+newmtl Mat_Porch_Pink
+Kd 0.84 0.61 0.70
+Ka 0.2 0.15 0.18
+Ks 0.08 0.08 0.08
+Ns 18.0
+d 1.0
+
+newmtl Mat_Plinth_Stone
+Kd 0.82 0.80 0.77
+Ka 0.18 0.18 0.18
+Ks 0.15 0.15 0.15
+Ns 32.0
+d 1.0
+
+newmtl Mat_Trim_Brown
+Kd 0.42 0.20 0.15
+Ka 0.15 0.08 0.06
+Ks 0.12 0.10 0.10
+Ns 24.0
+d 1.0
+
+newmtl Mat_Wood_Teak
+Kd 0.22 0.12 0.08
+Ka 0.10 0.06 0.04
+Ks 0.25 0.20 0.15
+Ns 48.0
+d 1.0
+
+newmtl Mat_Window_Glass
+Kd 0.10 0.16 0.18
+Ka 0.05 0.08 0.10
+Ks 0.75 0.80 0.85
+Ns 160.0
+d 1.0
+
+newmtl Mat_Steel_Black
+Kd 0.11 0.12 0.13
+Ka 0.05 0.05 0.06
+Ks 0.45 0.45 0.48
+Ns 80.0
+d 1.0
+
+newmtl Mat_Roof_Metal
+Kd 0.60 0.62 0.64
+Ka 0.18 0.18 0.20
+Ks 0.55 0.55 0.58
+Ns 96.0
+d 1.0
+
+newmtl Mat_PVC_White
+Kd 0.90 0.91 0.92
+Ka 0.2 0.2 0.2
+Ks 0.30 0.30 0.30
+Ns 60.0
+d 1.0
+
+newmtl Mat_Courtyard_Gray
+Kd 0.72 0.73 0.74
+Ka 0.18 0.18 0.18
+Ks 0.10 0.10 0.10
+Ns 22.0
+d 1.0
+
+newmtl Mat_Courtyard_Dark
+Kd 0.22 0.23 0.24
+Ka 0.08 0.08 0.08
+Ks 0.10 0.10 0.10
+Ns 22.0
+d 1.0

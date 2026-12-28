@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "name": "ZoneC_Kallai_SouthBeach",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Zone C: Kallai River, Kuttichira & South Beach" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [75.7680, 11.2220],
+            [75.8050, 11.2220],
+            [75.8050, 11.2480],
+            [75.7680, 11.2480],
+            [75.7680, 11.2220]
+          ]
+        ]
+      }
+    }
+  ]
+}

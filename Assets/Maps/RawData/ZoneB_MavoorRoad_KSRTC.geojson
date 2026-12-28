@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "name": "ZoneB_MavoorRoad_KSRTC",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Zone B: Mavoor Road, KSRTC Stand & Sarovaram" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [75.7780, 11.2440],
+            [75.8150, 11.2440],
+            [75.8150, 11.2740],
+            [75.7780, 11.2740],
+            [75.7780, 11.2440]
+          ]
+        ]
+      }
+    }
+  ]
+}
